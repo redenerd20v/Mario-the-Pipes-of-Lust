@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Mario & the Pipes of Lust</title>
+    <link rel="shortcut icon" href="assets/imgs/Mario-ico.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- MENU INICIAL -->
+    <div class="menu" id="menu">
+        <h1>Mario & the Pipes of Lust</h1>
+        <p class="subtitle">+18 | Pule os pipes e foda as princesas</p>
+        <button id="start-btn">COMEÇAR A PUTARIA</button>
+        <p class="controls">Teclado: qualquer tecla | Celular: toque na tela</p>
+    </div>
+
+    <div class="hud" id="hud" style="display: none;">
+        <div class="score">Fodas: <span id="score">0</span></div>
+        <div class="lives">Vidas: <span id="lives">1</span></div>
+    </div>
+
+    <div class="game-board" id="game-board" style="display: none;">
+        <img src="assets/imgs/clouds.png" class="cloud">
+        <img src="assets/imgs/mario.png" class="mario">
+        <img src="assets/imgs/pipe.png" class="pipe">
+    </div>
+
+    <div class="message" id="message"></div>
+
+    <div class="game-over">
+        <div class="game-over-content">
+            <h1>VOCÊ FOI FODIDO!</h1>
+            <p>O pipe te comeu gostoso no cu...</p>
+            <p>Fodas: <span id="final-score">0</span></p>
+            <button class="restart">TENTA DE NOVO, PUTINHA</button>
+        </div>
+    </div>
+
+</body>
+</html>
